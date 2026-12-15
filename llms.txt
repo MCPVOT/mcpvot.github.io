@@ -53,6 +53,4 @@ verified.
 ## Notes
 
 - Every URL in this file resolved with HTTP 200 when written (2026-12-15).
-- `mcpvot.xyz` does **not** currently resolve — the MCPVOTS project is linked to its GitHub
-  repository instead.
 - `https://mcpvot.github.io/sitemap.xml` and `/robots.txt` accompany this file.

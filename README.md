@@ -2,7 +2,7 @@
 
 > **Building AI agents, real-estate platforms, and on-chain economies.**
 
-Live at **[https://mcpvot.github.io](https://mcpvot.github.io)** · [mcpvot.xyz](https://mcpvot.xyz) · [xpequi.xyz](https://xpequi.xyz) · [github.com/MCPVOT](https://github.com/MCPVOT)
+Live at **[https://mcpvot.github.io](https://mcpvot.github.io)** · [xpequi.xyz](https://xpequi.xyz) · [github.com/MCPVOT](https://github.com/MCPVOT)
 
 ![Next.js](https://img.shields.io/badge/Next.js_16-000000?logo=next.js&logoColor=white)
 ![React](https://img.shields.io/badge/React_19-61DAFB?logo=react&logoColor=black)
@@ -45,7 +45,7 @@ Key sections:
 | # | Project | Description | Link |
 |---|---------|-------------|------|
 | 01 | **Pequi** | AI-powered real-estate platform for Colombia. Live in Ibagué (64 barrios) + Bogotá (212 barrios, 20 localidades). 15 AI tools, 18-endpoint public API, Ley 820 contracts, c402 monetization, Wompi payments, DeepSeek V4 agent with GRPO fine-tuning. | [xpequi.xyz](https://xpequi.xyz) |
-| 02 | **MCPVOTS** | AI agent micro-payment ecosystem on Base. VOTS token with deflationary burns, n8n automation, VoltAgent orchestration, autonomous trading, MCP protocol marketplace. | [mcpvot.xyz](https://mcpvot.xyz) |
+| 02 | **MCPVOTS** | AI agent micro-payment ecosystem on Base. VOTS token with deflationary burns, n8n automation, VoltAgent orchestration, autonomous trading, MCP protocol marketplace. | [github.com/MCPVOT/MCPVOTS](https://github.com/MCPVOT/MCPVOTS) |
 | 03 | **MCPVotsAGI** | Multi-model consensus SDK — specialist LLM outputs aggregated by a reward model into a single high-confidence answer; A2A protocol gateway, Redis-backed persistent memory. | [MCPVOT/mcpvotsagi](https://github.com/MCPVOT/mcpvotsagi) |
 | 04 | **Village of Thousands** | Sustainability-focused skateboard-culture lifestyle brand. Hybrid e-commerce: Shopify + custom Next.js storefront + Supabase Realtime. NYFW featured. | [villageofthousands.io](https://villageofthousands.io) |
 | 05 | **xpequi-api** | Colombia's first public real-estate data API. 18 endpoints, 276 barrios (Ibagué + Bogotá), c402 Protocol monetization, AVM valuation, live UVR/IPC, IPFS contract pinning, TypeScript + Python SDKs, MCP server. | [MCPVOT/xpequi-api](https://github.com/MCPVOT/xpequi-api) |
@@ -93,7 +93,6 @@ To update the live site, regenerate the static export from the Next.js source (m
 
 ## Links
 
-- 🌐 [mcpvot.xyz](https://mcpvot.xyz) — MCPVOT hub
 - 🏠 [xpequi.xyz](https://xpequi.xyz) — Pequi real-estate platform
 - 🐦 [X / Twitter — @MCPVOT](https://x.com/MCPVOT)
 - 🐙 [GitHub — MCPVOT](https://github.com/MCPVOT)

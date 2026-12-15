@@ -1,0 +1,58 @@
+# MCPVOT — AI Architek
+
+> MCPVOT ("AI Architek") builds autonomous AI agent systems, real-estate platforms and on-chain
+> payment rails — converging on S.D.A.E., a Sustainable Decentralized Autonomous Ecosystem.
+> One orchestrating harness (Hermes Agent) routes work to specialist sub-agents, a council of
+> models cross-checks high-stakes answers, and x402 rails let agents pay each other in USDC.
+
+- Live: https://mcpvot.github.io
+- GitHub: https://github.com/MCPVOT
+- X: https://x.com/MCPVOT
+- Contact: open an issue or a DM on GitHub / X
+
+## What he builds
+
+- **AI agent systems** — agent swarms with isolated workspaces (its own memory, sessions, tooling
+  and secrets per workspace), autonomous code audit, and an always-on security lane.
+- **Real-estate platforms** — Pequi: Colombian rental marketplace with Ley 820 contracts, an
+  18-endpoint public API, an AVM, and a DeepSeek V4 agent fine-tuned (RL/GRPO) for rental law.
+- **On-chain payment rails** — an x402 facilitator on Base (USDC · ERC-1155) for agent-to-agent
+  payments, plus the c402 fiat standard for Colombia (Wompi / PSE / Nequi).
+- **Middleware** — Rust (axum) API middleware for CRM systems: HMAC-signed webhooks, SSE fan-out,
+  rate/cooldown gating, and an honest error model that never returns a false success.
+
+## Projects
+
+| Project | What it is | Link |
+|---|---|---|
+| Pequi | AI-powered real-estate platform for Colombia — Ibagué (64 barrios) + Bogotá (212 barrios, 20 localidades), 15 AI tools, Ley 820 contracts, Wompi payments | https://xpequi.xyz |
+| xpequi-api | Colombia's first public real-estate data API — 18 endpoints, 276 barrios, c402 monetization, AVM, TypeScript + Python SDKs, MCP server | https://github.com/MCPVOT/xpequi-api |
+| MCPVOTS | AI agent micro-payment ecosystem on Base — VOTS token, n8n automation, VoltAgent orchestration, MCP protocol marketplace | https://github.com/MCPVOT/MCPVOTS |
+| MCPVotsAGI | Multi-model consensus SDK — specialist LLM outputs aggregated by a reward model into one high-confidence answer; A2A gateway, Redis-backed memory | https://github.com/MCPVOT/mcpvotsagi |
+| Village of Thousands | Sustainability-focused skateboard-culture lifestyle brand — Shopify + custom Next.js storefront + Supabase Realtime | https://villageofthousands.io |
+
+## Stack
+
+- **Agents:** Hermes Agent (harness), OpenCode and Cline (sub-agent workers), MCP 2026-07-28
+  stateless spec over Streamable HTTP, council of models with reward-model aggregation.
+- **Languages:** TypeScript, Python, Go, Rust, Solidity, SQL.
+- **Frontend / backend:** Next.js, React, Tailwind CSS, Three.js / React Three Fiber, PostgreSQL,
+  MySQL, MongoDB, Prisma, Neon, Supabase, Redis, Rust (axum), webhooks + HMAC, SSE.
+- **ML / RL:** PPO, GRPO, RLVR, multi-model consensus, reward-model aggregation.
+- **Payments / chain:** x402 V2 facilitator, c402, Wompi, PSE / Nequi, Base, Ethereum, Solana.
+- **Infra:** DigitalOcean, Vercel, Docker, GitHub Actions, Kubernetes (AMD Instinct), Nginx.
+- **Certs:** AMD AI Academy — *AI on AMD*, *Hugging Face on AMD*, *Kubernetes on AMD Instinct GPUs*.
+
+## How he works
+
+Spec-first, agent-driven: capture intent → route specialist sub-agents in parallel (one task per
+agent, isolated workspaces) → verify every artifact against a 3-stage gate (lint → typecheck →
+integration) → ship and self-monitor in production. No agent's self-report is trusted until it is
+verified.
+
+## Notes
+
+- Every URL in this file resolved with HTTP 200 when written (2026-12-15).
+- `mcpvot.xyz` does **not** currently resolve — the MCPVOTS project is linked to its GitHub
+  repository instead.
+- `https://mcpvot.github.io/sitemap.xml` and `/robots.txt` accompany this file.

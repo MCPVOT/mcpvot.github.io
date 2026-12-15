@@ -13,6 +13,15 @@ Live at **[https://mcpvot.github.io](https://mcpvot.github.io)** · [mcpvot.xyz]
 
 This repository hosts the static export of the **MCPVOT cyberpunk portfolio** — the personal site for [MCPVOT](https://github.com/MCPVOT) (ENS: `mcpvot.eth`), built with Next.js and React Three Fiber, served on GitHub Pages.
 
+## Machine-readable layer
+
+- [`/llms.txt`](https://mcpvot.github.io/llms.txt) — what MCPVOT builds, project table, stack, verified links
+- [`/robots.txt`](https://mcpvot.github.io/robots.txt) — AI crawlers explicitly allowed, points at the sitemap
+- [`/sitemap.xml`](https://mcpvot.github.io/sitemap.xml) — page + llms.txt
+- JSON-LD `@graph` in `index.html` head — Person, WebSite, ItemList (projects), FAQPage, ProfilePage, plus `rel=canonical`
+
+`index.html`'s `<main>` is kept byte-identical to the hydrated DOM the client bundle renders — the prerender is what crawlers quote, the bundle is what visitors see, and any drift between them silently changes the page (`_next/static/chunks/0co2-lg83zdcz.js` is the page component).
+
 ## About the Site
 
 A dark, neon cyberpunk portfolio covering the full engineering identity of MCPVOT: AI agents, real-estate platforms, and on-chain economies, converging toward **S.D.A.E.** — a Sustainable Decentralized Autonomous Ecosystem.
@@ -26,7 +35,7 @@ Key sections:
 - **ML & Reinforcement Learning** — PPO, GRPO, RLVR; multi-model consensus as an RL-inspired reliability mechanism
 - **How I Architect** — spec-first, agent-driven pipeline: *SPEC → ORCHESTRATE → BUILD → SHIP* with a 3-stage evaluation gate (lint → typecheck → integration)
 - **Agent Swarm Architecture** — orchestrating harness, specialist sub-agents, a council of models, persistent memory, security automation
-- **Developer Tooling** — Hermes Agent, OpenCode, Cline, Codex, MCP protocol
+- **Developer Tooling** — Hermes Agent, OpenCode, Cline, MCP protocol
 - **Automation & DevOps** — n8n, DeerFlow, VoltAgent, GitHub Actions CI/CD, Vercel Cron, Sentry, Upstash rate limiting
 - **Tech Stack** — full breakdown across languages, frontend, backend/DB, AI/agents, ML/RL, payments, blockchain, cloud/infra, identity, and storage/IPFS
 - **Recent Improvements** — changelog of notable updates (mobile overhaul, Wompi payouts, agent streaming, SEO discovery, Dashboard V3, and more)

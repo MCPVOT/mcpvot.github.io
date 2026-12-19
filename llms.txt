@@ -15,7 +15,7 @@
 - **AI agent systems** — agent swarms with isolated workspaces (its own memory, sessions, tooling
   and secrets per workspace), autonomous code audit, and an always-on security lane.
 - **Real-estate platforms** — Pequi: Colombian rental marketplace with Ley 820 contracts, an
-  18-endpoint public API, an AVM, and a DeepSeek V4 agent fine-tuned (RL/GRPO) for rental law.
+  33-operation public API (32 paths), an AVM, and a DeepSeek V4 agent fine-tuned (RL/GRPO) for rental law.
 - **On-chain payment rails** — an x402 facilitator on Base (USDC · ERC-1155) for agent-to-agent
   payments, plus the c402 fiat standard for Colombia (Wompi / PSE / Nequi).
 - **Middleware** — Rust (axum) API middleware for CRM systems: HMAC-signed webhooks, SSE fan-out,
@@ -26,7 +26,7 @@
 | Project | What it is | Link |
 |---|---|---|
 | Pequi | AI-powered real-estate platform for Colombia — Ibagué (64 barrios) + Bogotá (212 barrios, 20 localidades), 15 AI tools, Ley 820 contracts, Wompi payments | https://xpequi.xyz |
-| xpequi-api | Colombia's first public real-estate data API — 18 endpoints, 276 barrios, c402 monetization, AVM, TypeScript + Python SDKs, MCP server | https://github.com/MCPVOT/xpequi-api |
+| xpequi-api | Colombia's first public real-estate data API — 33 operations over 32 paths, 276 barrios, c402 monetization, AVM, TypeScript + Python + Rust SDKs, MCP server | https://github.com/MCPVOT/xpequi-api |
 | MCPVOTS | AI agent micro-payment ecosystem on Base — VOTS token, n8n automation, VoltAgent orchestration, MCP protocol marketplace | https://github.com/MCPVOT/MCPVOTS |
 | MCPVotsAGI | Multi-model consensus SDK — specialist LLM outputs aggregated by a reward model into one high-confidence answer; A2A gateway, Redis-backed memory | https://github.com/MCPVOT/mcpvotsagi |
 | Village of Thousands | Sustainability-focused skateboard-culture lifestyle brand — Shopify + custom Next.js storefront + Supabase Realtime | https://villageofthousands.io |

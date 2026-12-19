@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="424" viewBox="0 0 900 424" role="img" aria-labelledby="t d">
+<title id="t">mcpvot.github.io publishing flow</title>
+<desc id="d">A Next.js app is exported to static HTML, committed to main at the repo root, served by GitHub Pages, and read by crawlers through llms.txt and JSON-LD.</desc>
+<defs>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#0e1b16"/></pattern>
+  <marker id="arrC" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#00e5ff"/></marker>
+  <marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#00ff9c"/></marker>
+  <marker id="arrA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f0b25a"/></marker>
+</defs>
+<style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+    .edge { fill: none; }
+    .edgef { stroke-dasharray: 5 7; }
+    @keyframes dash { to { stroke-dashoffset: -12; } }
+    @keyframes pulse { 0% { opacity: 0; } 3% { opacity: .95; } 15% { opacity: 0; } 100% { opacity: 0; } }
+    @media (prefers-reduced-motion: no-preference) {
+      .edgef { animation: dash 1.1s linear infinite; }
+      .pl { animation: pulse 10.0s linear infinite; }
+    }
+    @media (prefers-reduced-motion: reduce) { .pk { display: none; } }
+</style>
+<rect width="900" height="424" fill="#050807"/>
+<rect width="900" height="424" fill="url(#grid)" opacity=".55"/>
+<text x="16.0" y="30.0" font-size="15" fill="#e7f5ee" font-weight="700">mcpvot.github.io — source → export → Pages → cited</text>
+<text x="884.0" y="30.0" font-size="10" fill="#7fb8a0" text-anchor="end">static export · GitHub Pages · main branch is the site</text>
+<line x1="16.0" y1="44.0" x2="884.0" y2="44.0" stroke="#143229" stroke-width="1.0"/>
+<rect x="14.0" y="62.0" width="148.0" height="170.0" rx="10" fill="#0a100d" stroke="#143229" stroke-width="1.0"/>
+<path d="M24.0 62.0 H152.0" stroke="#00e5ff" stroke-width="1.6" opacity=".8"/>
+<text x="25.0" y="85.0" font-size="9.8" fill="#00e5ff" font-weight="700" letter-spacing="0.8">01 · SOURCE</text>
+<text x="25.0" y="107.0" font-size="8.5" fill="#cfe9dc">Next.js 16 app</text>
+<text x="25.0" y="123.5" font-size="8.5" fill="#cfe9dc">lives in its own repo</text>
+<text x="25.0" y="140.0" font-size="8.5" fill="#cfe9dc">page component +</text>
+<text x="25.0" y="156.5" font-size="8.5" fill="#cfe9dc">React Three Fiber</text>
+<text x="25.0" y="173.0" font-size="8.5" fill="#cfe9dc">scene</text>
+<rect class="pl" x="14.0" y="62.0" width="148.0" height="170.0" rx="10" fill="none" stroke="#00e5ff" stroke-width="1.4" opacity="0" style="animation-delay:0.00s"/>
+<rect x="195.0" y="62.0" width="148.0" height="170.0" rx="10" fill="#0a100d" stroke="#143229" stroke-width="1.0"/>
+<path d="M205.0 62.0 H333.0" stroke="#00e5ff" stroke-width="1.6" opacity=".8"/>
+<text x="206.0" y="85.0" font-size="9.8" fill="#00e5ff" font-weight="700" letter-spacing="0.8">02 · EXPORT</text>
+<text x="206.0" y="107.0" font-size="8.5" fill="#cfe9dc">next build</text>
+<text x="206.0" y="123.5" font-size="8.5" fill="#cfe9dc">static export</text>
+<text x="206.0" y="140.0" font-size="8.5" fill="#cfe9dc">index.html prerender</text>
+<text x="206.0" y="156.5" font-size="8.5" fill="#cfe9dc">404.html · _next/*</text>
+<text x="206.0" y="173.0" font-size="8.5" fill="#cfe9dc">.nojekyll · svg</text>
+<rect class="pl" x="195.0" y="62.0" width="148.0" height="170.0" rx="10" fill="none" stroke="#00e5ff" stroke-width="1.4" opacity="0" style="animation-delay:1.95s"/>
+<rect x="376.0" y="62.0" width="148.0" height="170.0" rx="10" fill="#0a100d" stroke="#143229" stroke-width="1.0"/>
+<path d="M386.0 62.0 H514.0" stroke="#00e5ff" stroke-width="1.6" opacity=".8"/>
+<text x="387.0" y="85.0" font-size="9.8" fill="#00e5ff" font-weight="700" letter-spacing="0.8">03 · PUBLISH</text>
+<text x="387.0" y="107.0" font-size="8.5" fill="#cfe9dc">commit the export</text>
+<text x="387.0" y="123.5" font-size="8.5" fill="#cfe9dc">to main</text>
+<text x="387.0" y="140.0" font-size="8.5" fill="#cfe9dc">repo root =</text>
+<text x="387.0" y="156.5" font-size="8.5" fill="#cfe9dc">site root</text>
+<text x="387.0" y="173.0" font-size="8.5" fill="#cfe9dc">Pages serves it</text>
+<rect class="pl" x="376.0" y="62.0" width="148.0" height="170.0" rx="10" fill="none" stroke="#00e5ff" stroke-width="1.4" opacity="0" style="animation-delay:4.45s"/>
+<rect x="557.0" y="62.0" width="148.0" height="170.0" rx="10" fill="#0a100d" stroke="#143229" stroke-width="1.0"/>
+<path d="M567.0 62.0 H695.0" stroke="#00ff9c" stroke-width="1.6" opacity=".8"/>
+<text x="568.0" y="85.0" font-size="9.8" fill="#00ff9c" font-weight="700" letter-spacing="0.8">04 · SERVE</text>
+<text x="568.0" y="107.0" font-size="8.5" fill="#cfe9dc">mcpvot.github.io</text>
+<text x="568.0" y="123.5" font-size="8.5" fill="#cfe9dc">visitors get the</text>
+<text x="568.0" y="140.0" font-size="8.5" fill="#cfe9dc">hydrated DOM from</text>
+<text x="568.0" y="156.5" font-size="8.5" fill="#cfe9dc">the client bundle</text>
+<text x="568.0" y="173.0" font-size="8.5" fill="#cfe9dc">(page component)</text>
+<rect class="pl" x="557.0" y="62.0" width="148.0" height="170.0" rx="10" fill="none" stroke="#00ff9c" stroke-width="1.4" opacity="0" style="animation-delay:6.95s"/>
+<rect x="738.0" y="62.0" width="148.0" height="170.0" rx="10" fill="#0a100d" stroke="#143229" stroke-width="1.0"/>
+<path d="M748.0 62.0 H876.0" stroke="#00ff9c" stroke-width="1.6" opacity=".8"/>
+<text x="749.0" y="85.0" font-size="9.8" fill="#00ff9c" font-weight="700" letter-spacing="0.8">05 · CITED</text>
+<text x="749.0" y="107.0" font-size="8.5" fill="#cfe9dc">llms.txt · robots.txt</text>
+<text x="749.0" y="123.5" font-size="8.5" fill="#cfe9dc">sitemap.xml</text>
+<text x="749.0" y="140.0" font-size="8.5" fill="#cfe9dc">JSON-LD @graph —</text>
+<text x="749.0" y="156.5" font-size="8.5" fill="#cfe9dc">Person · WebSite ·</text>
+<text x="749.0" y="173.0" font-size="8.5" fill="#cfe9dc">ItemList · FAQPage</text>
+<rect class="pl" x="738.0" y="62.0" width="148.0" height="170.0" rx="10" fill="none" stroke="#00ff9c" stroke-width="1.4" opacity="0" style="animation-delay:9.45s"/>
+<path id="p-e0" class="edge edgef" d="M164.0 146.0 L192.0 146.0" stroke="#00e5ff" stroke-width="1.5" marker-end="url(#arrC)" opacity="1.0"/>
+<text x="178.0" y="138.0" font-size="7.4" fill="#7fb8a0" text-anchor="middle">export</text>
+<path id="p-e1" class="edge edgef" d="M345.0 146.0 L373.0 146.0" stroke="#00e5ff" stroke-width="1.5" marker-end="url(#arrC)" opacity="1.0"/>
+<text x="359.0" y="138.0" font-size="7.4" fill="#7fb8a0" text-anchor="middle">commit</text>
+<path id="p-e2" class="edge edgef" d="M526.0 146.0 L554.0 146.0" stroke="#00e5ff" stroke-width="1.5" marker-end="url(#arrC)" opacity="1.0"/>
+<text x="540.0" y="138.0" font-size="7.4" fill="#7fb8a0" text-anchor="middle">serve</text>
+<path id="p-e3" class="edge edgef" d="M707.0 146.0 L735.0 146.0" stroke="#00e5ff" stroke-width="1.5" marker-end="url(#arrC)" opacity="1.0"/>
+<text x="721.0" y="138.0" font-size="7.4" fill="#7fb8a0" text-anchor="middle">crawl</text>
+<circle class="pk" r="3.2" fill="#00e5ff" opacity="0"><animateMotion dur="10.0s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.012;0.192;1"><mpath href="#p-e0"/></animateMotion><animate attributeName="opacity" dur="10.0s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.008;0.018;0.192;0.198;1"/></circle>
+<circle class="pk" r="3.2" fill="#00e5ff" opacity="0"><animateMotion dur="10.0s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.262;0.442;1"><mpath href="#p-e1"/></animateMotion><animate attributeName="opacity" dur="10.0s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.258;0.268;0.442;0.448;1"/></circle>
+<circle class="pk" r="3.2" fill="#00ff9c" opacity="0"><animateMotion dur="10.0s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.512;0.692;1"><mpath href="#p-e2"/></animateMotion><animate attributeName="opacity" dur="10.0s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.508;0.518;0.692;0.698;1"/></circle>
+<circle class="pk" r="3.2" fill="#00ff9c" opacity="0"><animateMotion dur="10.0s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.762;0.942;1"><mpath href="#p-e3"/></animateMotion><animate attributeName="opacity" dur="10.0s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.758;0.768;0.942;0.948;1"/></circle>
+<rect x="24.0" y="260.0" width="852.0" height="54.0" rx="9" fill="#0a100d" stroke="#00ff9c" stroke-width="1.0" stroke-dasharray="4 4"/>
+<text x="36.0" y="280.0" font-size="9.5" fill="#00ff9c" font-weight="700" letter-spacing="0.9">DRIFT GUARD</text>
+<text x="36.0" y="297.0" font-size="8.6" fill="#cfe9dc">index.html's &lt;main&gt; is kept byte-identical to the hydrated DOM the bundle renders — the prerender is what crawlers quote, the bundle is what visitors see</text>
+<text x="24.0" y="354.0" font-size="9.2" fill="#00e5ff" font-weight="700" letter-spacing="0.9">IN THE PAGE</text>
+<text x="24.0" y="371.0" font-size="8.4" fill="#cfe9dc">About · Certifications · Projects · x402 Facilitator · ML &amp; RL · How I Architect · Agent Swarm · Developer Tooling · Automation &amp; DevOps · Tech Stack · Recent Improvements</text>
+<text x="16.0" y="412.0" font-size="7.8" fill="#3f5a50">moving dot = one stage further along the publish path · the site is plain files: any static server serves it</text>
+</svg>

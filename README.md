@@ -4,6 +4,12 @@
 
 Live at **[https://mcpvot.github.io](https://mcpvot.github.io)** · [xpequi.xyz](https://xpequi.xyz) · [github.com/MCPVOT](https://github.com/MCPVOT)
 
+## Publishing flow
+
+<p align="center"><img src="./assets/flow.svg" alt="mcpvot.github.io flow: 01 SOURCE (Next.js app in its own repo) → 02 EXPORT (static export: index.html prerender, 404.html, _next, .nojekyll) → 03 PUBLISH (commit to main, repo root is the site root) → 04 SERVE (GitHub Pages, hydrated DOM) → 05 CITED (llms.txt, robots.txt, sitemap.xml, JSON-LD @graph)" width="100%"></p>
+
+Five stages: the Next.js app (kept in its own repo) is exported to static files, the export is committed to `main` at the repo root, GitHub Pages serves it, and crawlers get the same story through `llms.txt`, `robots.txt`, `sitemap.xml` and the JSON-LD `@graph`. The drift guard is the rule that keeps it honest — `index.html`'s `<main>` stays byte-identical to the hydrated DOM the bundle renders.
+
 ![Next.js](https://img.shields.io/badge/Next.js_16-000000?logo=next.js&logoColor=white)
 ![React](https://img.shields.io/badge/React_19-61DAFB?logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
@@ -44,11 +50,11 @@ Key sections:
 
 | # | Project | Description | Link |
 |---|---------|-------------|------|
-| 01 | **Pequi** | AI-powered real-estate platform for Colombia. Live in Ibagué (64 barrios) + Bogotá (212 barrios, 20 localidades). 15 AI tools, 18-endpoint public API, Ley 820 contracts, c402 monetization, Wompi payments, DeepSeek V4 agent with GRPO fine-tuning. | [xpequi.xyz](https://xpequi.xyz) |
+| 01 | **Pequi** | AI-powered real-estate platform for Colombia. Live in Ibagué (64 barrios) + Bogotá (212 barrios, 20 localidades). 15 AI tools, 33-operation public API (32 paths), Ley 820 contracts, c402 monetization, Wompi payments, DeepSeek V4 agent with GRPO fine-tuning. | [xpequi.xyz](https://xpequi.xyz) |
 | 02 | **MCPVOTS** | AI agent micro-payment ecosystem on Base. VOTS token with deflationary burns, n8n automation, VoltAgent orchestration, autonomous trading, MCP protocol marketplace. | [github.com/MCPVOT/MCPVOTS](https://github.com/MCPVOT/MCPVOTS) |
 | 03 | **MCPVotsAGI** | Multi-model consensus SDK — specialist LLM outputs aggregated by a reward model into a single high-confidence answer; A2A protocol gateway, Redis-backed persistent memory. | [MCPVOT/mcpvotsagi](https://github.com/MCPVOT/mcpvotsagi) |
 | 04 | **Village of Thousands** | Sustainability-focused skateboard-culture lifestyle brand. Hybrid e-commerce: Shopify + custom Next.js storefront + Supabase Realtime. NYFW featured. | [villageofthousands.io](https://villageofthousands.io) |
-| 05 | **xpequi-api** | Colombia's first public real-estate data API. 18 endpoints, 276 barrios (Ibagué + Bogotá), c402 Protocol monetization, AVM valuation, live UVR/IPC, IPFS contract pinning, TypeScript + Python SDKs, MCP server. | [MCPVOT/xpequi-api](https://github.com/MCPVOT/xpequi-api) |
+| 05 | **xpequi-api** | Colombia's first public real-estate data API. 33 operations over 32 paths, 276 barrios (Ibagué + Bogotá), c402 Protocol monetization, AVM valuation, live UVR/IPC, IPFS contract pinning, TypeScript + Python SDKs, MCP server. | [MCPVOT/xpequi-api](https://github.com/MCPVOT/xpequi-api) |
 
 ## Repository Layout
 
@@ -61,6 +67,7 @@ mcpvot.github.io/
 ├── _next/              # Next.js build assets (chunks, static)
 ├── favicon.ico         # Site icon
 ├── pequi-logo.png      # Pequi logo asset
+├── assets/flow.svg     # Animated publishing flow (README) 
 ├── .nojekyll           # Disables Jekyll processing on GitHub Pages
 └── *.svg               # Inline SVG assets
 ```
